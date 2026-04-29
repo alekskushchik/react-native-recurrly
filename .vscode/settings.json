@@ -3,5 +3,7 @@
     "source.fixAll": "explicit",
     "source.organizeImports": "explicit",
     "source.sortMembers": "explicit"
-  }
+  },
+  "editor.fontSize": 14,
+  "editor.fontFamily": "Fira Code, 'Dank Mono', Cascadia Code PL, 'Comic Mono', 'JetBrains Mono', MonoLisa-RegularItalic, monospace"
 }
