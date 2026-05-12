@@ -1,9 +1,13 @@
 import { Link } from 'expo-router';
-import { Text, View } from 'react-native';
+import { Text } from 'react-native';
+import { SafeAreaView as RNSafeAreaView } from 'react-native-safe-area-context';
+import { styled } from 'nativewind';
+
+const SafeAreaView = styled(RNSafeAreaView);
 
 export default function App() {
   return (
-    <View className="flex-1 items-center justify-center bg-white">
+    <SafeAreaView className="flex-1 items-center justify-center bg-white">
       <Text className="text-xl font-bold text-primary">Welcome to Nativewind!</Text>
       <Link href="/Onboarding" className="mt-4 rounded bg-success px-4 py-2 text-white">
         Go to Onboarding
@@ -26,6 +30,6 @@ export default function App() {
       >
         Spotify Subscriptions
       </Link>
-    </View>
+    </SafeAreaView>
   );
 }
